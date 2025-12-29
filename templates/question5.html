@@ -1,0 +1,59 @@
+<!-- HTML -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<!-- Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="路易吉洋樓 Luigi’s Mansion 神秘鬼怪冒險問題遊戲">
+  <meta name="keywords" content="路易吉洋樓，Luigi’s Mansion，鬼怪，冒險，遊戲">
+  <meta name="author" content="梁子晴">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>路易吉洋樓｜第五題</title>
+  <link rel="icon" type="image/x-icon" href="../static/img/favicon.png">
+  <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<!-- Body -->
+<body  data-page="q5">
+    
+    <!-- 雲霧背景 -->
+    <div class="clouds"></div>
+
+    <!-- 導航 -->
+    <nav class="site-header">
+        <button class="nav-button" onclick="location.href='/'">主頁</button>
+        <button class="nav-button" onclick="location.href='/admin'">管理員</button>
+    </nav>
+
+    <div class="container">
+
+        <!-- 倒數計時器 -->
+        <div id="quiz-timer">⏱ 10</div>
+
+        <!-- 標題 -->
+        <h2 style="font-style: italic; margin-bottom: 0px;">歡迎來到路易吉洋樓！</h2>
+        <h3 style="font-style: italic;">回答所有問題才能逃出！</h3>
+        <h2 style="margin-bottom: 0px;">第五題</h2>
+
+        <!-- 圖像 -->
+        <img src="../static/img/Q2.jpeg" alt="路易吉洋樓的圖像" class="question-img"/>
+
+        <!-- 問題 5 標題 -->
+        <h1 class="question-title">XXX？</h1>
+
+        <!-- 表單 ABCD 選項 -->
+        <form class="form-question" action="/check" method="post">
+            <div class="option-container" required>
+                <label class="option"><input type="radio" name="q5" value="a"/> A. XXX</label>
+                <label class="option"><input type="radio" name="q5" value="b"/> B. XXX</label>
+                <label class="option"><input type="radio" name="q5" value="c"/> C. XXX</label>
+                <label class="option"><input type="radio" name="q5" value="d"/> D. XXX</label>
+            </div>
+
+        <!-- 遞交按鈕 -->
+        <button type="submit" class="submit-btn" style="margin-top: 12px;">下一題</button>
+
+      </form>
+    </div>
+<script src="../static/js/quizFlow.js"></script>
+</body>
+</html>

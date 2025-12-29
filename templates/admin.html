@@ -1,0 +1,113 @@
+<!-- HTML -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<!-- Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="梁子晴">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>路易吉洋樓｜管理員</title>
+  <link rel="icon" type="image/x-icon" href="../static/img/favicon.png">
+  <link rel="stylesheet" href="../static/css/admin.css">
+</head>
+<!-- Body -->
+<body>
+    <!-- 導航 -->
+    <nav class="site-header">
+        <button class="nav-button" onclick="location.href='/'">主頁</button>
+        <button class="nav-button" onclick="location.href='/admin'">管理員</button>
+    </nav>
+
+  <div>
+    <h1>路易吉洋樓 管理員界面</h1>
+    <h2 style="font-weight: normal;">搜尋數據庫紀錄</h2>
+
+    <!-- 篩選-->
+    <form id="filterForm">
+      <div>
+        <label for="nameFilter">姓名</label>
+        <input id="nameFilter" type="text" placeholder="搜尋姓名" />
+      </div>
+
+      <div>
+        <label for="genderFilter">性別</label>
+        <select id="genderFilter">
+          <option value="">全部</option>
+          <option value="男">男</option>
+          <option value="女">女</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="speciesFilter">品種</label>
+        <select id="speciesFilter">
+          <option value="">全部</option>
+          <option value="捉鬼師">捉鬼師</option>
+          <option value="人類">人類</option>
+          <option value="鬼怪">鬼怪</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="expFilter">捉鬼經驗</label>
+        <select id="expFilter">
+          <option value="">全部</option>
+          <option value="1">1 星</option>
+          <option value="2">2 星</option>
+          <option value="3">3 星</option>
+          <option value="4">4 星</option>
+          <option value="5">5 星</option>
+        </select>
+      </div>
+
+      <div>
+        <button type="submit" class="submit-btn">提交</button>
+        <button type="button" id="resetBtn" class="reset-btn">重設</button>
+      </div>
+    </form>
+
+    <p>總記錄數: <span id="totalRecords">{{ records|length }}</span></p>
+
+    <!-- 數據庫資料表 -->
+    <table id="recordsTable">
+      <thead>
+        <tr>
+          <th>時間戳記</th>
+          <th>名稱</th>
+          <th>性別</th>
+          <th>品種</th>
+          <th>捉鬼經驗</th>
+          <th>第一題</th>
+          <th>第二題</th>
+          <th>第三題</th>
+          <th>第四題</th>
+          <th>第五題</th>
+          <th>分數</th>
+          <th>最近三次作答平均分</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for record in records %}
+        <tr>
+          <td>{{ record[0] }}</td>
+          <td>{{ record[1] }}</td>
+          <td>{{ record[2] }}</td>
+          <td>{{ record[3] }}</td>
+          <td>{{ record[4] }}</td>
+          <td>{{ record[5].upper() }}</td>
+          <td>{{ record[6].upper() }}</td>
+          <td>{{ record[7].upper() }}</td>
+          <td>{{ record[8].upper() }}</td>
+          <td>{{ record[9].upper() }}</td>
+          <td>{{ record[10] }}</td>
+          <td>{{ "%.2f"|format(record[11] if record[11] else 0) }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+</div>
+
+  <!-- 載入 admin.js -->
+  <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>

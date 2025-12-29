@@ -1,0 +1,57 @@
+<!-- HTML -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<!-- Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="路易吉洋樓 Luigi’s Mansion 神秘鬼怪冒險問題遊戲">
+  <meta name="keywords" content="路易吉洋樓，Luigi’s Mansion，鬼怪，冒險，遊戲">
+  <meta name="author" content="梁子晴">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>路易吉洋樓｜成績</title>
+  <link rel="icon" type="image/x-icon" href="../static/img/favicon.png">
+  <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<!-- Body -->
+<body data-page="check">
+    
+    <!-- 雲霧背景 -->
+    <div class="clouds"></div>
+
+    <!-- 導航 -->
+    <nav class="site-header">
+        <button class="nav-button" onclick="location.href='/'">主頁</button>
+        <button class="nav-button" onclick="location.href='/admin'">管理員</button>
+    </nav>
+
+    <div class="container">
+
+        <!-- 標題 -->
+        <h2 style="color: white; font-style: italic;">完成!</h2>
+        <h2>您的捉鬼成績</h2>
+
+        <!-- 成績容器 -->
+        <div class="result-container">
+            <!-- 分數 -->
+            <h1 class="score">0 / 5</h1>
+            <!-- 核對答案方盒 -->
+            <div class="result-box">
+                <div class="result-row"><span>第一題：</span><b id="r1">-</b></div>
+                <div class="result-row"><span>第二題：</span><b id="r2">-</b></div>
+                <div class="result-row"><span>第三題：</span><b id="r3">-</b></div>
+                <div class="result-row"><span>第四題：</span><b id="r4">-</b></div>
+                <div class="result-row"><span>第五題：</span><b id="r5">-</b></div>
+            </div>
+
+            <!-- 最近三次遞交的平均分 -->
+            <h3 class="avg-result">最近三次捉鬼平均分：0.00</h3>
+
+        <!-- 遞交按鈕 -->
+        <button class="explore-button" style="margin: 0px 20px 20px 20px"><a href="/final">逃出洋樓</a></button>
+        <button class="explore-button" style="margin: 0px 20px"><a href="/register">再玩一次</a></button>
+        
+        </div>
+    </div>
+<script src="../static/js/quizFlow.js"></script> 
+</body>
+</html>

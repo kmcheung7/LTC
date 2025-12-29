@@ -1,0 +1,132 @@
+/* 佈局與風格 */
+
+/* 整體佈局與風格 */
+body {
+  margin: 0;
+  padding: 40px 60px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #000;
+  background: #fff;
+}
+
+.main-container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* 所有欄位寛度一致 */
+* {
+  box-sizing: border-box;
+}
+
+/* 導航 */
+nav.site-header {
+  width: 100%;
+  display: flex;
+  justify-content: right;
+  margin: auto;
+  padding: 16px 16px 20px 16px;
+  gap: 12px;
+}
+
+/* 用户及管理員按鈕*/
+.nav-button {
+  background-color: #000; 
+  font-size: 16px;
+  color: yellow;
+  padding: 8px 20px;
+  border: 0px solid;
+  border-radius: 80px;
+  cursor: pointer;
+}
+
+/* 提交按鈕*/
+.submit-btn {
+  background: #000;
+  color: #fff;
+  border: 1px solid #000;
+  border-radius: 12px;
+  padding: 10px 28px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 300px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* 重設按鈕*/
+.reset-btn {
+  background: #000;
+  color: #fff;
+  border: 1px solid #000;
+  border-radius: 12px;
+  padding: 10px 28px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 8px;
+}
+
+/* 按鈕滑鼠懸浮效果 */
+button:hover {
+  opacity: 0.8;
+}
+
+
+/* 表單欄位 */
+label {
+  display: inline-block;
+  width: 140px;
+  margin: 18px 30px 18px 0;
+  font-weight: 700;
+}
+
+input[type="text"],
+select {
+  width: 320px;
+  padding: 10px 12px;
+  border: 2px solid #000;
+  background: #fff;
+  color: #000;
+  font-size: 16px;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: none;
+}
+
+/* 總記錄數 */
+.total-records {
+  margin-top: 28px;
+  font-weight: 700;
+}
+
+
+/* 數據庫資料表 */
+.table-container {
+  margin-top: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead th {
+  background: #000;
+  color: #fff;
+  font-weight: 700;
+}
+
+th, td {
+  border: 2px solid #000;
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+tbody td {
+  background: #fff;
+}
